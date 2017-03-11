@@ -1,5 +1,5 @@
 # About the Module
-This "Professional Portfolio" project is a University module whose intent is to provide students with the opportunity to develop their own portfolio sites before being unleashed on the professional world. In my case, I already have an existing portfolio. However, I have decided to embrace this opportunity to make a slightly more unique portfolio to showcase more of my skills than the existing one does.
+This "Professional Portfolio" project is a University module whose intent is to provide students with the opportunity to develop their own portfolio sites before being unleashed on the professional world. In my case, I already have an existing portfolio. However, I have decided to embrace this opportunity to make a slightly more unique portfolio to showcase my skills and accomplishments more aptly than the existing one does.
 
 # About the Website
 The intention of this project is to first and foremost develop a professionally designed and functioning portfolio site.

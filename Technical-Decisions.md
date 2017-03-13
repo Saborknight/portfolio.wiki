@@ -1,0 +1,6 @@
+# Why not use an existing Content Management System?
+I could have easily chosen to use WordPress or another Content Management System(CMS) of choice for this project. Choosing an actively developed CMS like this would have definitely been the optimal solution to display my projects and skills in a professional manner whilst also being incredibly quick and easy to set up and work with. It would have meant using an existing theme and created my own child theme based off this chosen theme. It would have been efficient and effective.
+
+_So why didn't I just use an existing CMS?_
+
+To demonstrate my skills more effectively, it made more sense that the visitor were already experiencing something I made myself rather than using an existing CMS application. Anyone can host/signup for a WordPress site and then fill it with their portfolio projects, customise the design a little and be done with it. However, this approach of using a CMS application just to deliver the content quickly without actually designing and developing the experience seems contradictory to me when one of my career paths requires exactly that. To design and develop systems which offer an experience for the target audience to quickly understand, make use of, and therefore enjoy data is why I am a developer.
